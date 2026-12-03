@@ -2,7 +2,7 @@
 layout: page
 title: CV
 excerpt: "Curriculum vitae of Nandan Joshi — physicist working across machine intelligence, quantum computing, and digital-asset infrastructure."
-modified: 2026-05-10
+modified: 2026-11-11
 ---
 
 <div class="cv-identity">
@@ -25,11 +25,24 @@ Curriculum spanning opportunity analysis, business model design, agile product m
 
 **[QMI Lab](/research/qmi-lab/) — Quantum & Machine Intelligence Laboratory** <span class="cv-meta">2025 – present</span>
 
-Independent research lab studying intelligence, learning, and representation across classical and quantum computation. Three pillars: foundations of machine intelligence (classical, publish-now), quantum machine intelligence (near-term, benchmark-driven), and quantum world models (long-horizon, agenda-setting).
+Independent research lab studying intelligence, learning, and representation across classical and quantum computation. Three pillars: foundations of machine intelligence, quantum machine intelligence, and quantum world models.
 
-**[AstroLLM](/research/astrollm/) — Domain-specialized LLM for astronomy** <span class="cv-meta">2025 – present</span>
+- **Quantum-circuit classification heads, benchmarked** — gated benchmark of parameterized quantum circuit heads against matched linear, MLP, and tensor-network (MPS) heads on a frozen text encoder. Calibration phase complete over five seeds with a mostly negative result; methods note in preparation.
+- **Romanization and cross-lingual transfer** — tokenizer-level analysis across eleven tokenizers and five languages complete; inference-only model measurements running, fine-tuning planned.
+- **[Lodestar](https://github.com/qmilab/lodestar)** — open-source trust layer for AI agents: a replayable record of what an agent observed, believed, and did, with a memory firewall and a policy kernel for approvals. TypeScript, Apache 2.0, published on npm.
+- **[Asterism](https://github.com/qmilab/asterism)** — open-source local-first runtime for many distinct agents, each with separate memory, secrets, skills, and autonomy level. TypeScript, Apache 2.0, published on npm.
 
-Domain-specialized retrieval-grounded language model family for astronomy. QLoRA fine-tuning on Qwen3 base models with deep integration to NASA ADS, SIMBAD, and the NASA Exoplanet Archive. Custom evaluation suite for grounding accuracy, tool routing, abstention, and pedagogical quality.
+**[AstroLLM](/research/astrollm/) — Retrieval-grounded language model for astronomy** <span class="cv-meta">2025 – present</span>
+
+Open-source research copilot for astronomy built on Qwen3.5 base models with retrieval over NASA ADS and live SIMBAD lookup. Hybrid BM25 and dense retrieval ablated end to end; a working copilot with an abstention grammar and a citation guard; pre-registered evaluation and training pilots with kill criteria. Fine-tuning has not started.
+
+**Post-quantum cryptography** <span class="cv-meta">2026 – present</span>
+
+**[slh-dsa-zig](https://github.com/nandanito/slh-dsa-zig)** — pure-Zig implementation of SLH-DSA (FIPS 205), the stateless hash-based signature standard. Passes the NIST ACVP vectors for all twelve parameter sets; constant-time checks on key generation and signing (Valgrind, x86-64); not audited. Ships with a [guide](/slh-dsa-zig/) that teaches the scheme from the standard.
+
+**Confidential digital assets** <span class="cv-meta">2026 – present</span>
+
+Reproducible studies of what confidential-token systems hide and what they leave visible, established by running reference applications with every claim traced to evidence: [XLS-96 Confidential MPTs on the XRP Ledger](https://github.com/nandanito/xrpl-confidential-positions) ([write-up](/writing/amounts-not-relationships/)) and [Zeto on Paladin](https://github.com/nandanito/evm-confidential-positions) on the EVM side. Devnet only.
 
 ## Work Experience
 
@@ -158,4 +171,4 @@ Won the annual flagship hackathon for the æternity Blockchain Network. Team sub
 
 ## Skills
 
-Solution Architecture · Digital Assets · Machine Learning · Quantum Computing · Reinforcement Learning · Large Language Models · Computational Physics · Distributed Ledger Technology · Decentralized Identity · Knowledge Graphs · Software Architecture · Cross-Border Payments · Pattern Recognition · Numerical Methods
+Solution Architecture · Digital Assets · Machine Learning · Quantum Computing · Reinforcement Learning · Large Language Models · AI Agent Infrastructure · Post-Quantum Cryptography · Computational Physics · Distributed Ledger Technology · Decentralized Identity · Knowledge Graphs · Software Architecture · Cross-Border Payments · Pattern Recognition · Numerical Methods

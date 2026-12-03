@@ -145,6 +145,25 @@ $base0f: #d33682 !default;
   color: #6e5500;
 }
 
+/* Field cards: a short list of work items, each with its own status badge */
+.card-list {
+  margin: 0;
+  padding-left: 1.1em;
+
+  li {
+    margin-bottom: 0.9em;
+  }
+
+  .status {
+    display: table;
+    margin-top: 0.4em;
+  }
+}
+
+.featured-lede {
+  margin-bottom: 1.25em;
+}
+
 /* CV page — identity block at the top + right-floated dates inside entries */
 .cv-identity {
   margin: 0 0 2.5em 0;
